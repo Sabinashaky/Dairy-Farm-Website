@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dairy Farm</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            width: 200px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Fresh Dairy Farm</h1>
+        <p>Healthy and Fresh Dairy Products</p>
+    </header>
+
+    <section class="products">
+
+        <div class="card">
+            <h2>Milk</h2>
+            <p>Pure cow milk</p>
+            <button onclick="showDetails('Milk is rich in calcium!')">Details</button>
+        </div>
+
+        <div class="card">
+            <h2>Butter</h2>
+            <p>Fresh homemade butter</p>
+            <button onclick="showDetails('Butter is made from fresh cream!')">Details</button>
+        </div>
+
+        <div class="card">
+            <h2>Cheese</h2>
+            <p>Delicious cheese</p>
+            <button onclick="showDetails('Cheese is full of protein!')">Details</button>
+        </div>
+
+    </section>
+
+    <div id="output"></div>
+
+    <script>
+        function showDetails(message) {
+            document.getElementById("output").innerText = message;
+        }
+    </script>
+
+</body>
+</html>
